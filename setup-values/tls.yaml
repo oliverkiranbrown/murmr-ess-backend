@@ -2,8 +2,8 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-only
 
-certManager:
-  clusterIssuer: letsencrypt-prod
+ingress:
+  tlsEnabled: false
 
 elementAdmin:
   ingress:
