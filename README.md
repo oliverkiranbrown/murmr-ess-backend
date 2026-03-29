@@ -1,4 +1,4 @@
-# `<app name>` Backend Setup for local development
+# Murmr Backend Setup
 
 ## Background
 
@@ -9,65 +9,11 @@ To set yourself up for local development, please follow the guide below:
 
 ## Single Node Kubernetes Clusters
 
-### Linux
-
-- [kind](https://kind.sigs.k8s.io/docs/user/quick-start/) : A good starting point for a single node cluster on a local laptop
-- [k3s](https://k3s.io/) : A good starting point for a single node cluster on a virtual machine
-
-You can also install [k9s](https://k9scli.io/) to view and manage your cluster with a TUI.
-
-### MacOS
-
-- [rancher](https://rancher-desktop.io/) : A good starting point for a single node cluster with a GUI. Uses k3s under the hood.
-
-### Windows
-
-- [rancher](https://rancher-desktop.io/) : A good starting point for a single node cluster with a GUI. Uses k3s under the hood.
-
-## kubectl (Kubernetes Command Line Interface)
-
-- Go to the [kubernetes.io](https://kubernetes.io/docs/tasks/tools/) page to download and install kubectl
-
-- With rancher, use `kubectl config use-context rancher-desktop` to switch to the rancher context.
-- With kind, use `kubectl config use-context kind-<cluster name>` to switch to the kind context.
-
-## Helm
-
-- Go to the [helm.sh](https://helm.sh/docs/intro/install/) page to download and install helm
-
-## Set-up
-
-### Local laptops
-
-#### Linux
-
-Linux users can use the script from ESS Community repo [`scripts/setup_dev_cluster.sh`](https://github.com/element-hq/ess-helm/blob/main/scripts/setup_test_cluster.sh) to set up a local cluster ready to use.
-
-Clone the ess-helm repository:
-
-```bash
-$ git clone https://github.com/element-hq/ess-helm
-```
-
-Run the setup script :
-
-```bash
-$ ./scripts/setup_dev_cluster.sh
-```
-
-#### MacOS & Windows
-
-MacOS users should use [rancher](#macos) and [mkcert](#mkcert) to set up the local CA.
-
 #### Setup
 
 Follow the [ESS Community README](https://github.com/element-hq/ess-helm/tree/main?tab=readme-ov-file#setting-up-the-stack).
 
 If you are using the values from this repo, you can skip configuring your values from the demo files.
-
-For local testing:
- - For the DNS hostnames, use any `*.localhost` domain. They will automatically point to your local machine.
- - For the certificates, "Use existing certificates" option with mkcert. See below for a script simplifying the setup for the workshop.
 
 ##### Certificates
 
@@ -213,10 +159,6 @@ For VPS, you should follow the ESS Community README.
 kubectl get pods -n ess -w
 NAME                                                   READY   STATUS      RESTARTS   AGE
 ```
-
-#### Watch in Rancher UI
-
-![Rancher](assets/rancher.png)
 
 #### Setup steps
 

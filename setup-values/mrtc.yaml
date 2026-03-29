@@ -1,3 +1,4 @@
+# Not needed yet, will need to be VERY careful when implementing...
 matrixRTC:
   extraEnv:
   - name: LIVEKIT_INSECURE_SKIP_VERIFY_TLS

@@ -1,0 +1,16 @@
+elementAdmin:
+  ingress:
+    host: admin.murmr.coop
+elementWeb:
+  ingress:
+    host: chat.murmr.coop
+matrixAuthenticationService:
+  ingress:
+    host: auth.murmr.coop
+matrixRTC:
+  ingress:
+    host: mrtc.murmr.coop
+serverName: murmr.coop
+synapse:
+  ingress:
+    host: matrix.murmr.coop
