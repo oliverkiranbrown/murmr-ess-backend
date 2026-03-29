@@ -1,0 +1,22 @@
+matrixAuthenticationService:
+  additional:
+    auth.yaml:
+      config: |
+        account:
+          password_registration_enabled: true
+          password_change_allowed: true
+          registration_token_required: true
+          password_registration_email_required: false
+
+synapse:
+  additional:
+    user-config.yaml:
+      config: |
+        user_directory:
+          enabled: true
+          search_all_users: true
+          prefer_local_users: true
+        room_prejoin_state:
+          disable_default_event_types: false
+          additional_event_types:
+            - coop.murmr.event
