@@ -20,3 +20,5 @@ synapse:
           disable_default_event_types: false
           additional_event_types:
             - coop.murmr.event
+        app_service_config_files:
+          - external_share_appservice.yaml

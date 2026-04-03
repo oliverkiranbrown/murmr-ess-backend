@@ -1,0 +1,9 @@
+id: "external-event-share-bridge"
+url: "https://murmr.coop/"
+as_token: "${AS_TOKEN}"
+hs_token: "${HS_TOKEN}"
+sender_localpart: "external-rsvp-bot"
+namespaces:
+  users:  # List of users we're interested in
+    - exclusive: false
+      regex: "@external-invite-bot:.*"

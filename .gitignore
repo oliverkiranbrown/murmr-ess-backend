@@ -1,2 +1,2 @@
 *.pem
-demo-values/ess.yaml
+.env
