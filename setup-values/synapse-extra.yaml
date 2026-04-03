@@ -1,0 +1,12 @@
+synapse:
+  extraConfigFiles:
+    external_share_appservice.yaml: |
+      id: "external-event-share-bridge"
+      url: "https://murmr.coop/"
+      as_token: # Fill in 
+      hs_token: # Fill in
+      sender_localpart: "external-invite-bot"
+      namespaces:
+        users:
+          - exclusive: false
+            regex: "@external-invite-bot:.*"
