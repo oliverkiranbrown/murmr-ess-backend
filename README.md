@@ -11,9 +11,7 @@ To set yourself up for local development, please follow the guide below:
 
 #### Setup
 
-Follow the [ESS Community README](https://github.com/element-hq/ess-helm/tree/main?tab=readme-ov-file#setting-up-the-stack).
-
-If you are using the values from this repo, you can skip configuring your values from the demo files.
+Follow the [ESS Community README](https://github.com/element-hq/ess-helm/tree/main?tab=readme-ov-file#setting-up-the-stack). Murmr requires some custom state events and the configuration of Hookshot. The [advanced docs](https://github.com/element-hq/ess-helm/blob/main/README.md#setting-up-the-stack) explain how to setup these services inside of ESS. 
 
 ##### Certificates
 

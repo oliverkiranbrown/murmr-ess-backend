@@ -1,9 +1,0 @@
-synapse:
-  extraVolumes:
-    - name: external-share-appservice
-      configMap:
-        name: external-share-appservice-registration
-  extraVolumeMounts:
-    - name: external-share-appservice
-      mountPath: /data/external_share_appservice.yaml
-      subPath: external_share_appservice.yaml
