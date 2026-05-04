@@ -13,76 +13,20 @@ To set yourself up for local development, please follow the guide below:
 
 Follow the [ESS Community README](https://github.com/element-hq/ess-helm/tree/main?tab=readme-ov-file#setting-up-the-stack). Murmr requires some custom state events and the configuration of Hookshot. The [advanced docs](https://github.com/element-hq/ess-helm/blob/main/README.md#setting-up-the-stack) explain how to setup these services inside of ESS. 
 
-##### Certificates
+#### Testing
 
-Initialize the namespace with `kubectl create namespace ess`.
-
-###### mkcert
-
-Useful to set up ESS on a local machine. See the [github project](https://github.com/FiloSottile/mkcert)
-
-The workshop repository contains a script to set up local certificates on your local machine.
-
-Example usage:
+You can run the following command locally (before deployment to a VPS) to perform a dry run of building the helm chart. 
 
 ```bash
-$ ./build-certs.sh demo-values/hostnames.yaml demo-values
-Enter the base domain name for the certificates : ess-matrix-2025.localhost
-
-Created a new certificate valid for the following names 📜
- - "ess-matrix-2025.localhost"
-
-The certificate is at "./ess-matrix-2025.localhost.pem" and the key at "./ess-matrix-2025.localhost-key.pem" ✅
-
-It will expire on 14 January 2028 🗓
-
-secret/ess-well-known-certificate created
-
-Created a new certificate valid for the following names 📜
- - "matrix.ess-matrix-2025.localhost"
-
-The certificate is at "./matrix.ess-matrix-2025.localhost.pem" and the key at "./matrix.ess-matrix-2025.localhost-key.pem" ✅
-
-It will expire on 14 January 2028 🗓
-
-secret/ess-matrix-certificate created
-
-Created a new certificate valid for the following names 📜
- - "mrtc.ess-matrix-2025.localhost"
-
-The certificate is at "./mrtc.ess-matrix-2025.localhost.pem" and the key at "./mrtc.ess-matrix-2025.localhost-key.pem" ✅
-
-It will expire on 14 January 2028 🗓
-
-secret/ess-mrtc-certificate created
-
-Created a new certificate valid for the following names 📜
- - "chat.ess-matrix-2025.localhost"
-
-The certificate is at "./chat.ess-matrix-2025.localhost.pem" and the key at "./chat.ess-matrix-2025.localhost-key.pem" ✅
-
-It will expire on 14 January 2028 🗓
-
-secret/ess-chat-certificate created
-
-Created a new certificate valid for the following names 📜
- - "auth.ess-matrix-2025.localhost"
-
-The certificate is at "./auth.ess-matrix-2025.localhost.pem" and the key at "./auth.ess-matrix-2025.localhost-key.pem" ✅
-
-It will expire on 14 January 2028 🗓
-
-secret/ess-auth-certificate created
-
-Created a new certificate valid for the following names 📜
- - "admin.ess-matrix-2025.localhost"
-
-The certificate is at "./admin.ess-matrix-2025.localhost.pem" and the key at "./admin.ess-matrix-2025.localhost-key.pem" ✅
-
-It will expire on 14 January 2028 🗓
-
-secret/ess-admin-certificate created
+helm template --namespace "ess" ess oci://ghcr.io/element-hq/ess-helm/matrix-stack \
+  -f hostnames.yaml \
+  -f tls.yaml \
+  -f auth.yaml \
+  -f mrtc.yaml \
+  --debug
 ```
+
+
 
 ##### To setup the default demo files
 
