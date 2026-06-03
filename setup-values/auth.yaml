@@ -59,5 +59,6 @@ synapse:
           disable_default_event_types: false
           additional_event_types:
             - coop.murmr.event
+            - coop.murmr.relationship
         app_service_config_files:
           - whatsapp_bridge.yaml
