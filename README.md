@@ -35,6 +35,7 @@ cd demo-values
 helm upgrade --install --namespace "ess" ess oci://ghcr.io/element-hq/ess-helm/matrix-stack -f hostnames.yaml  -f tls.yaml -f auth.yaml -f mrtc.yaml --wait
 cd -
 ```
+Make a .env file (copying .sample.env) and then run provision-users.sh in thr terminal to create your users for dev testing.
 
 ##### Matrix RTC local setup
 
