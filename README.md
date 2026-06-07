@@ -39,6 +39,8 @@ Make a `.env` file (copying `.sample.env`) and then run `provision-users.sh` in 
 cp .sample.env ./.env
 ```
 
+Create secure passwords via `openssl rand -base64 12`
+
 ##### Matrix RTC local setup
 
 The following values should be used to test Matrix RTC locally.
