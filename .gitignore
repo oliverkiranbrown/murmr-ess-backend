@@ -1,2 +1,4 @@
 *.pem
-.env
+.env*
+!.env.sample
+!*.sample.env
