@@ -1,5 +1,10 @@
 # Murmr Backend Setup
 
+## Part of Murmr
+
+- [murmr-mobile-app](https://github.com/oliverkiranbrown/murmr-mobile-app) — the Flutter + Matrix client that connects to this homeserver
+- [murmr-website](https://github.com/oliverkiranbrown/murmr-website) — the marketing and waitlist site
+
 ## Background
 
 With murmr, we're firmly committed to our user's digital soverignity and want to embed these values in the stack of technologies we use to develop our application. Given these values, rather than locking our user's data away in a private database, we'll use the [matrix] protocol's free and open-source Element Server Suite. 
