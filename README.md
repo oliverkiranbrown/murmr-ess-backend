@@ -14,6 +14,15 @@ To set yourself up for local development, please follow the guide below:
 
 ## Single Node Kubernetes Clusters
 
+Pick a single-node cluster to run this on:
+
+- **Linux** — [kind](https://kind.sigs.k8s.io/docs/user/quick-start/) on a laptop, [k3s](https://k3s.io/) on a virtual machine. [k9s](https://k9scli.io/) is handy for watching pods in a TUI.
+- **macOS / Windows** — [Rancher Desktop](https://rancher-desktop.io/) gives you a GUI and runs k3s underneath.
+
+Then install kubectl from [kubernetes.io](https://kubernetes.io/docs/tasks/tools/) and Helm from [helm.sh](https://helm.sh/docs/intro/install/), and point kubectl at your cluster with `kubectl config use-context rancher-desktop` (Rancher) or `kubectl config use-context kind-<cluster name>` (kind).
+
+For a laptop, point the hostnames in `hostnames.yaml` at `*.murmr.localhost` with `serverName: murmr.localhost`. The committed values use `example.com` placeholders, which is what you want for a real deployment.
+
 #### Setup
 
 Follow the [ESS Community README](https://github.com/element-hq/ess-helm/tree/main?tab=readme-ov-file#setting-up-the-stack). Murmr requires some custom state events and the configuration of Hookshot. The [advanced docs](https://github.com/element-hq/ess-helm/blob/main/README.md#setting-up-the-stack) explain how to setup these services inside of ESS. 
