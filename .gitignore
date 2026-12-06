@@ -2,3 +2,6 @@
 .env*
 !.env.sample
 !*.sample.env
+# OS cruft
+.DS_Store
+*.p8

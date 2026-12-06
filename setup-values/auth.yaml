@@ -6,16 +6,16 @@ hookshot:
         generic:
           enabled: true
           outbound: true
-          urlPrefix: https://murmr.coop/e/
+          urlPrefix: https://example.com/e/
           userIdPrefix: external-invite-bot
           allowJsTransformationFunctions: false
           waitForComplete: true
           enableHttpGet: true
         bridge:
           # homeserver configuration 
-          domain: murmr.coop
+          domain: example.com
           url: http://localhost:8008
-          mediaUrl: https://murmr.coop 
+          mediaUrl: https://example.com 
           port: 9993
           bindAddress: 127.0.0.1
         # TODO: Add a passFile at some point
