@@ -1,5 +1,13 @@
 # Murmr Backend Setup
 
+## Part of Murmr
+
+- https://github.com/oliverkiranbrown/murmr-mobile-app — the Flutter + Matrix client that connects to this homeserver
+- https://github.com/oliverkiranbrown/murmr-local-dev-ess — a lighter, laptop-only backend for app development
+- https://github.com/oliverkiranbrown/murmr-website — the marketing and waitlist site
+
+This repo is for a real deployment (single-node Kubernetes on a VPS, as the rest of the README describes). If you only need a backend on your own machine to develop the app, start with `murmr-local-dev-ess` instead.
+
 ## Background
 
 With murmr, we're firmly committed to our user's digital soverignity and want to embed these values in the stack of technologies we use to develop our application. Given these values, rather than locking our user's data away in a private database, we'll use the [matrix] protocol's free and open-source Element Server Suite. 
