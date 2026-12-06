@@ -3,10 +3,7 @@
 ## Part of Murmr
 
 - [murmr-mobile-app](https://github.com/oliverkiranbrown/murmr-mobile-app) — the Flutter + Matrix client that connects to this homeserver
-- [murmr-local-dev-ess](https://github.com/oliverkiranbrown/murmr-local-dev-ess) — a lighter, laptop-only backend for app development
 - [murmr-website](https://github.com/oliverkiranbrown/murmr-website) — the marketing and waitlist site
-
-This repo is for a real deployment (single-node Kubernetes on a VPS, as the rest of the README describes). If you only need a backend on your own machine to develop the app, start with `murmr-local-dev-ess` instead.
 
 ## Background
 
